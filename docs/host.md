@@ -1,6 +1,10 @@
 # SilverDragon rare targets
 
-The alpha targets WoW Forever 1.60.1.71619, interface 16001. Connect grants the active context and reads the zone preference. Core owns shared targeting, deduplication between providers, world-distance ranking, buttons and macros. This adapter only reads SilverDragon.
+Connect grants the active context and reads the zone preference. Core owns shared targeting, deduplication between providers, world-distance ranking, buttons and macros. This adapter only reads SilverDragon.
+
+**Client preview** · WoW Forever, Classic Era, TBC Anniversary, Mists Classic, Retail. The [manifest](../tools/product.json) pins the tested interface numbers. Verify the host in game before release.
+
+[SilverDragon.toc](https://github.com/kemayo/wow-silverdragon/blob/v2026.44/SilverDragon.toc) lists all five interfaces. Check focus changes and shared candidates with RareScanner.
 
 ## Host contract
 
